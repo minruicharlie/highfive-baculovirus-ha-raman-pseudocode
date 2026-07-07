@@ -1,0 +1,7 @@
+event,criterion,pat_event_time_h_after_inoculation,pat_event_culture_time_h,event_value,next_offline_culture_time_h,lead_time_gain_h,offline_assay_turnaround_h,lead_time_gain_to_result_h,turnaround_assumption
+Dim peak,maximum of retained Dim trajectory after inoculation,65.48333333333332,111.48333333333332,19.447165985959323,116.18333333333337,4.7000000000000455,0.5,5.2000000000,cell counter/Cedex turnaround estimate
+Via <90%,first retained Via trajectory value below 90%,65.81666666666666,111.81666666666666,89.99428778041329,116.18333333333337,4.366666666666703,0.5,4.8666666667,cell counter/Cedex turnaround estimate
+tHA >=8 step,first retained tHA trajectory value reaching 8 log2 steps,82.26666666666668,128.26666666666668,8.0,140.52,12.25333333333333,1.5,13.7533333333,HA sample processing plus hemagglutination turnaround estimate
+eHA >=5 step,first retained eHA trajectory value reaching 5 log2 steps,108.80000000000001,154.8,5.0,164.2,9.399999999999977,1.5,10.9000000000,HA sample processing plus hemagglutination turnaround estimate
+Gln <=2.5 mM,first retained Gln trajectory value at or below 2.5 mM,74.38333333333334,120.38333333333334,2.4978260670355747,140.52,20.13666666666667,0.5,20.6366666667,cell counter/Cedex turnaround estimate
+tHA plateau,first retained tHA value >=10 with <1-step increase over the following 24 h,108.80000000000001,154.8,10.0,164.2,9.399999999999977,1.5,10.9000000000,HA sample processing plus hemagglutination turnaround estimate

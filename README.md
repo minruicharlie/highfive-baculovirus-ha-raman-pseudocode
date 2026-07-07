@@ -17,7 +17,8 @@ sensitive process information.
 code/
   Clean Python scripts, configuration, and requirements documenting the final
   modeling workflow. Full reruns require the withheld raw input files to be
-  restored locally.
+  restored locally; Figure 6 and Supplementary Figure S2 can be regenerated
+  directly from public source-data CSV files.
 
 data/inputs/
   Non-sensitive process-time metadata retained for descriptor definitions.
@@ -48,7 +49,8 @@ submission_documents/
 - Non-sensitive operation-time metadata used to define inoculation-aligned
   descriptors.
 - Machine-readable manuscript and supplementary table source data.
-- Non-sensitive aggregate/summary figure source data.
+- Non-sensitive aggregate/summary figure source data, including Figure 6 and
+  Supplementary Figure S2 source-data files.
 - Aggregated model-output summaries and ablation tables.
 - Supplementary material prepared for the submission package.
 

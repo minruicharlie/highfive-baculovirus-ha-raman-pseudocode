@@ -24,6 +24,7 @@ MODEL_STEPS = [
 ARTICLE_STEPS = [
     "compile_article_tables.py",
     "make_final_figures.py",
+    "make_pat_application_figures.py",
 ]
 
 

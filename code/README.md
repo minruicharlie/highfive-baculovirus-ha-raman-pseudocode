@@ -25,6 +25,8 @@ relative to the submission-package root, which contains `code/`, `data/`, and
 - `src/make_figure1_source_data.py`: source data tables for Figure 1.
 - `src/make_figure1.py`: Figure 1 renderer.
 - `src/make_final_figures.py`: Figures 1-5 renderer.
+- `src/make_pat_application_figures.py`: public-source renderer for Figure 6
+  and Supplementary Figure S2.
 - `src/run_all_article_outputs.py`: ordered entry point for the final article pipeline.
 
 ## Run
@@ -55,6 +57,13 @@ To print the run order:
 python code\src\run_all_article_outputs.py --list
 ```
 
+Figure 6 and Supplementary Figure S2 can also be regenerated directly from the
+public source-data CSV files without restoring the withheld raw inputs:
+
+```powershell
+python code\src\make_pat_application_figures.py
+```
+
 ## Inputs and Outputs
 
 Inputs expected by the final scripts:
@@ -74,3 +83,5 @@ Expected outputs:
 - Article tables and supplementary source workbook: `results/tables`
 - Article figures: `results/figures`
 - Figure source data: `results/figures/source_data`
+- Public-source PAT application figures: `results/figures/Figure6_PAT_application_case.png`
+  and `results/figures/Supplementary_Figure_S2_batch_heterogeneity_map.png`

@@ -1,14 +1,16 @@
 # Source Data
 
 This directory contains machine-readable non-sensitive source data for the
-reported manuscript tables, supplementary tables, selected figure summaries, and
-Supplementary Figure S1.
+reported manuscript tables, supplementary tables, selected figure summaries,
+Supplementary Figure S1, and Supplementary Figure S2.
 
 ## Contents
 
 - `tables/`: source data for the main tables and supplementary tables.
 - `figures/`: aggregate or summary source data for main-text figure panels.
 - `supplementary_figure_s1/`: source data used to draw Supplementary Figure S1.
+- `supplementary_figure_s2/`: source data used to draw the batch-heterogeneity
+  feature map in Supplementary Figure S2.
 
 ## Withheld Point-Level Files
 
